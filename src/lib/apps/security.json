@@ -51,7 +51,8 @@
             "arch": "veracrypt",
             "opensuse": "veracrypt",
             "nix": "veracrypt",
-            "homebrew": "--cask veracrypt"
+            "homebrew": "--cask veracrypt",
+            "nobara": "veracrypt"
         },
         "unavailableReason": "Not in official Debian/Ubuntu/Fedora repos. Download from [veracrypt.fr/en/Downloads](https://veracrypt.fr/en/Downloads.html).",
         "icon": {
